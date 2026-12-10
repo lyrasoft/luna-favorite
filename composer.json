@@ -19,6 +19,9 @@
         "lyrasoft/luna": "^2.2"
     },
     "extra": {
+        "branch-alias": {
+            "dev-main": "1.x-dev"
+        },
         "windwalker":{
             "packages": [
                 "Lyrasoft\\Favorite\\FavoritePackage"
